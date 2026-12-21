@@ -1,5 +1,7 @@
 # Bydkz - 比亚迪智能近场解锁与控车助手 🚗
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](./LICENSE)
+
 欢迎使用 **Bydkz**！这是一款专为比亚迪（BYD）车主量身打造的第三方轻量化智能控车 APP。我们致力于为您提供比官方原版更丝滑、更自动化的个性化用车体验，让您的爱车真正实现“靠近即解锁，离开即上锁”。
 
 ![Release](https://img.shields.io/github/v/release/Qcby/Bydkz?label=最新版本&color=success)
@@ -68,3 +70,7 @@
 
 ---
 *版权信息 © 2026 Bydkz-Qcby* *感谢您的使用！如果您觉得这个工具好用，请在右上角给项目点一个 ⭐ Star 支持一下！*
+
+## License
+
+本项目采用 [MITNC-1.0 (MIT + NO CLAUDE)](./LICENSE) 许可协议。
